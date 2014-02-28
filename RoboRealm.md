@@ -8,19 +8,20 @@ The RoboRealm program can be used to do all of the target analysis on the driver
 
 Steps to get vision working:
 Install RoboRealm
-Create a set of filters
-1. Grey Scale
-2. Exponential
-3. Blob Filter - Brightest with count threshold 1000
-4. Shape_Match - Display cofidence, box; Rotational Invariance checked; Min conf. 30, Mac conf. 100; filter size 0-1000; filter orientation 0-360; Select to 3.
-a. Click Train and create a folder with the EXACT image you're trying to find.
-5. Set variables - LEFT_TARGET_CONFIDENCE value SHAPE_CONFIDENCE (probably need is array checked)
-6. Display Variables
+Create a set of filters that execute in this order
+* Grey Scale
+* Exponential
+* Blob Filter - Brightest with count threshold 1000
+* Shape_Match - Display cofidence, box; Rotational Invariance checked; Min conf. 30, Mac conf. 100; filter size 0-1000; filter orientation 0-360; Select to 3.
+* Click Train and create a folder with the EXACT image you're trying to find.
+* Set variables - LEFT_TARGET_CONFIDENCE value SHAPE_CONFIDENCE (probably need is array checked)
+* Display Variables
 
-Save the filter software
+Check out the screen - it should make you happy.
+Save the filter
 
-Follow the steps in the programming guide for network tables setup
+Follow the steps in the programming guide for network tables setup.
 
-Figure out how to push the LEFT_TARGET_CONFIDENCE value into network tables
+Figure out how to push the LEFT_TARGET_CONFIDENCE value into network tables.
 
-Read the LEFT_TARGET_CONFIDENCE value in the robot code
+Read the LEFT_TARGET_CONFIDENCE value in the robot code.
