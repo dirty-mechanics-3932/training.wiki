@@ -1,3 +1,6 @@
+Git versions are points in time snapshots of the code.
+
+
 ========
 Helpful git command line commands:
 ========
@@ -35,6 +38,13 @@ Find out what remote repositories are associated with a local checkout:
 
 Compare branch "testbot" with working copy in current directory:  
 *git difftool testbot .*
+
+Find and restore a deleted file:<br>
+*Adam-Gresh-MBP-2:FRC-3932 agresh$ git rev-list -n 1 HEAD -- src/org/dirtymechanics/frc/FireButtonEventHandler.java*<br>
+*e834242ca0972d7c21e191ffdc9f7c8d333ee697*<br>
+*Adam-Gresh-MBP-2:FRC-3932 agresh$ git checkout "e834242ca0972d7c21e191ffdc9f7c8d333ee697" src/org/dirtymechanics/frc/FireButtonEventHandler.java*<br>
+*Adam-Gresh-MBP-2:FRC-3932 agresh$ ls src/org/dirtymechanics/frc/FireButtonEventHandler.java*<br>
+
 
 Sometimes things go wrong.  You run some commands, you get lost and somehow it seems like you are no longer in sync with the remote repository.  Your diff commands don't seem to reflect what's in the remote, checkouts seem to be behaving in strange ways.  In that case you may need to "reset your remote".  This is also a very handy way of insuring that you don't have to type the URL when you want to push, pull, fetch, etc.
 
