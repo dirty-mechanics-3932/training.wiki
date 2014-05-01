@@ -57,3 +57,18 @@ Sometimes things go wrong.  You run some commands, you get lost and somehow it s
 *Adam-Gresh-MBP-2:FRC-3932 agresh$ git remote -v* <br>
 *origin	https://adamzg@github.com/daniel-ruess/FRC-3932/ (fetch)* <br>
 *origin	https://adamzg@github.com/daniel-ruess/FRC-3932/ (push)* <br>
+
+Configuration:  <br>
+*git config --local --list* <br>
+*core.repositoryformatversion=0* <br>
+*core.filemode=false* <br>
+*.* <br>
+*.* <br>
+*.* <br>
+*core.hidedotfiles=dotGitOnly* <br>
+*remote.origin.url=https://adamzg@github.com/daniel-ruess/FRC-3932/* <br>
+*remote.origin.fetch=+refs/heads/*:refs/remotes/origin/** <br>
+*user.name=Adam Gresh* <br>
+
+Global Configuration:  <br>
+*git config --list*
