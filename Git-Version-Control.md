@@ -118,28 +118,28 @@ A conflict happens when you've made a change to the same line as your friend.  I
 
 Once you're done merging you need to commit the changes to finish resolving the conflict...
 
-_Adam-Gresh-MBP-2:FRC-3932 agresh$ git status_
-_# On branch testbot_
-_# All conflicts fixed but you are still merging._
-_#   (use "git commit" to conclude merge)_
-_#_
-_# Changes to be committed:_
-_#_
-_#	modified:   src/org/dirtymechanics/frc/Woolly.java_
-_#	modified:   src/org/dirtymechanics/frc/component/arm/Boom.java_
-_#	modified:   src/org/dirtymechanics/frc/component/arm/ScrewDrive.java_
-_#_
-_# Changes not staged for commit:_
-_#   (use "git add <file>..." to update what will be committed)_
-_#   (use "git checkout -- <file>..." to discard changes in working directory)_
-_#_
-_#	modified:   nbproject/project.xml_
-_#_
-_# Untracked files:_
-_#   (use "git add <file>..." to include in what will be committed)_
-_#_
-_#	src/org/dirtymechanics/frc/Woolly.java.orig_
-_Adam-Gresh-MBP-2:FRC-3932 agresh$ git commit -m "merge changes from st. louis into my branch"_
-_[testbot 745cd73] merge changes from st. louis into my branch_
-_Adam-Gresh-MBP-2:FRC-3932 agresh$ _
+_Adam-Gresh-MBP-2:FRC-3932 agresh$ git status_ <br>
+_# On branch testbot_ <br>
+_# All conflicts fixed but you are still merging._ <br>
+_#   (use "git commit" to conclude merge)_ <br>
+_#_ <br>
+_# Changes to be committed:_ <br>
+_#_ <br>
+_#	modified:   src/org/dirtymechanics/frc/Woolly.java_ <br>
+_#	modified:   src/org/dirtymechanics/frc/component/arm/Boom.java_ <br>
+_#	modified:   src/org/dirtymechanics/frc/component/arm/ScrewDrive.java_ <br>
+_#_ <br>
+_# Changes not staged for commit:_ <br>
+_#   (use "git add <file>..." to update what will be committed)_ <br>
+_#   (use "git checkout -- <file>..." to discard changes in working directory)_ <br>
+_#_ <br>
+_#	modified:   nbproject/project.xml_ <br>
+_#_ <br>
+_# Untracked files:_ <br>
+_#   (use "git add <file>..." to include in what will be committed)_ <br>
+_#_ <br>
+_#	src/org/dirtymechanics/frc/Woolly.java.orig_ <br>
+_Adam-Gresh-MBP-2:FRC-3932 agresh$ git commit -m "merge changes from st. louis into my branch"_ <br>
+_[testbot 745cd73] merge changes from st. louis into my branch_ <br>
+_Adam-Gresh-MBP-2:FRC-3932 agresh$ _ <br>
 
