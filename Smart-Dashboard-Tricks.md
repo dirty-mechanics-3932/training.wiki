@@ -1,0 +1,1 @@
+The smart dashboard provides the concept of a "[sendable chooser](https://wpilib.screenstepslive.com/s/3120/m/7932/l/81109-choosing-an-autonomous-program-from-smartdashboard)" that allows you to do things like pick which autonomous code to run.
