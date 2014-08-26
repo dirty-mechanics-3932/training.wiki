@@ -1,6 +1,21 @@
 Git versions are points in time snapshots of the code.
 
 
+
+========
+Typical workflow once you have a cloned repository
+========
+Add new files that you created and commit new files and changes to local repository:     
+*git add **     
+*git commit -a -m "I updated the code to...so that the robot can..."*     
+
+Push the files to the remote repository (from default (origin) to remote (master)):    
+*git push -u origin remote*    
+
+Fetch changes from the remote (master) to the local repository and update working copy to latest revision:   
+*git fetch*   
+*git pull*   
+
 ========
 Helpful git command line commands:
 ========
