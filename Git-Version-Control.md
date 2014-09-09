@@ -20,11 +20,13 @@ Fetch changes from the remote (master) to the local repository and update workin
 *git fetch*   
 *git pull*   
 
-Sometimes you might need to deploy some older code to the robot.  That requires checking the log and creating a branch.  Once you have created the branch you can [push it to the repository](https://help.github.com/articles/pushing-to-a-remote)...(more to come)  
+Sometimes you might need to deploy some older code to the robot.  That requires [checking](http://git-scm.com/book/en/Git-Branching-Branch-Management) and [creating branches](http://stackoverflow.com/questions/2816715/branch-from-a-previous-commit-using-git).  Once you have created the branch you can [push it to the repository](https://help.github.com/articles/pushing-to-a-remote)...(more to come)  
 *git log*  
+*git branch the_branch sha1-of-commit*  
+*git branch*  
 *git push origin the_branch*  
 
-Where "the_branch" is the named branch you want to push to the origin.
+Where <sha1-of-commit> is the commit that you want to branch from, "the_branch" is the named branch you want to create and push to the origin.
 
 
 ========
@@ -168,4 +170,3 @@ _#	src/org/dirtymechanics/frc/Woolly.java.orig_ <br>
 _Adam-Gresh-MBP-2:FRC-3932 agresh$ git commit -m "merge changes from st. louis into my branch"_ <br>
 _[testbot 745cd73] merge changes from st. louis into my branch_ <br>
 _Adam-Gresh-MBP-2:FRC-3932 agresh$ _ <br>
-
