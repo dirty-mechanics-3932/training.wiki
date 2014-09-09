@@ -20,8 +20,8 @@ Fetch changes from the remote (master) to the local repository and update workin
 *git fetch*   
 *git pull*   
 
-Sometimes you might need to deploy some older code to the robot.  That requires checking the log and creating a branch.  Once you have created the branch you can [push it to the repository](https://help.github.com/articles/pushing-to-a-remote)...(more to come)
-*git push origin the_branch*
+Sometimes you might need to deploy some older code to the robot.  That requires checking the log and creating a branch.  Once you have created the branch you can [push it to the repository](https://help.github.com/articles/pushing-to-a-remote)...(more to come) 
+*git push origin the_branch* 
 
 
 ========
