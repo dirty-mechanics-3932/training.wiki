@@ -1,0 +1,19 @@
+Software Agenda
+- In progress:  Understand how to use the version control system (github) in order to reliably version the code  
+-- Plan:  
+--- Schedule training with github's educational support staff
+--- Using the two laptops for the sibling and the competition bot demonstrate how code can be modified on one system and then synchronized on the other through github.  
+--- Create a contrived conflict in the code and explore/demonstrate conflict resolution as a team.  Use this as an opportunity to highlight the Single Responsibility Principle.  By creating classes that have only one reason to change we decrease the likelihood of a conflict in the version control system as it becomes less likely that two authors will modify the same class at the same time.
+- In progress:  Teach students how to safely and effectively refactor code without breaking it in order to provide better OO designs including readability, reuse and the creation of rich extensible libraries of classes.  
+-- Plan:   
+--- review introduce method, introduce parameter, introduce constant, etc.
+- Future:  Demonstrate the use of TDD for creating high quality software and driving good OO design concepts including reducing the number of dependencies between classes and methods.  
+-- Plan:  
+--- As soon as the new eclipse based platform and new API become available I hope to introduce JUnit to further demonstrate safe refactoring techniques using TDD.  
+--- Get some of the legacy code under test, particularly areas that may be problematic  
+--- Review and refactor the button code which was developed using TDD.  Discuss some of the design concepts that were driven by TDD such as passing time values as method parameters to allow for better testing.  This eliminated the coupling with the system time.  
+- Future:  Demonstrate the capabilities (value and accuracy) of various sensors including acoustic range finders, infrared range finders, break beam sensors, etc.  
+-- Plan:  
+--- Construct a test board with cRIO and various sensors  
+--- Have students code sample programs with reusable classes using good OO design  
+--- Interact with the smart dashboard where appropriate  
