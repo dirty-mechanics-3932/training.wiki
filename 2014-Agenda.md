@@ -1,3 +1,14 @@
+Suggested Reading:  
+[SOLID (object-oriented design)](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design))   
+[PrinciplesOfOod ](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)  
+[Effective Java (2nd Edition)](http://www.amazon.com/Effective-Java-Edition-Joshua-Bloch/dp/0321356683/ref=sr_1_1?ie=UTF8&qid=1411129375&sr=8-1&keywords=effective+java)  
+[Clean Code: A Handbook of Agile Software Craftsmanship](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/ref=sr_1_1?ie=UTF8&qid=1411129335&sr=8-1&keywords=clean+code)  
+[Working Effectively With Legacy Code](http://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052/ref=sr_1_1?ie=UTF8&qid=1411129294&sr=8-1&keywords=working+effectively+with+legacy+code)   
+[Design Patterns: Elements of Reusable Object-Oriented Software](http://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612/ref=sr_1_1?ie=UTF8&qid=1411129424&sr=8-1&keywords=design+patterns)  
+[Refactoring: Improving the Design of Existing Code](http://www.amazon.com/Refactoring-Improving-Design-Existing-Code/dp/0201485672/ref=sr_1_1?ie=UTF8&qid=1411129465&sr=8-1&keywords=refactor)   
+
+
+
 Software Agenda
 - In progress:  Understand how to use the version control system (github) in order to reliably version the code  
 -- Plan:  
