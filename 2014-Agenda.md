@@ -11,7 +11,7 @@ Suggested Reading:
 
 Software Agenda
 - Future:  Re-establish fully functional autonomous with robo realm and hot goal capability
-- Future:  Look at better even model mechanisms
+- Future:  Look at better even model mechanisms  
 -- Plan:  Look a button event model and use it for a basis for discussions around why some of our controls don't seem to work reliably.  Could bouncing be the cause (how do we check?  maybe a press/hold display on screen that will show released to check for unexpected release events?  Radu?)?  How do we get the buttons to feel more responsive?  What other things can we do in the code to make a better event model and remove the dependencies on timing things in our code?
 - In progress:  Understand how to use the version control system (github) in order to reliably version the code  
 -- Plan:  
