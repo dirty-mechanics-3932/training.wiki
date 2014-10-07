@@ -9,20 +9,20 @@ The RoboRealm program can be used to do all of the target analysis on the driver
 
 Steps to get vision working:
 Install RoboRealm
-Create a set of filters that execute in this order
-* Grey Scale
-* Exponential
-* Blob Filter - Brightest with count threshold 1000
-* Shape_Match - Display cofidence, box; Rotational Invariance checked; Min conf. 30, Mac conf. 100; filter size 0-1000; filter orientation 0-360; Select to 3.
-* Click Train and create a folder with the EXACT image you're trying to find.
-* Set variables - LEFT_TARGET_CONFIDENCE value SHAPE_CONFIDENCE (probably need is array checked)
-* Display Variables
+Create a set of filters that execute in this order  
+* Grey Scale  
+* Exponential  
+* Blob Filter - Brightest with count threshold 1000  
+* Shape_Match - Display cofidence, box; Rotational Invariance checked; Min conf. 30, Max conf. 100; filter size 0-1000; filter orientation 0-360; Select to 3.  
+* Click Train and create a folder with the EXACT image you're trying to find.  
+* Set variables - HOT_CONFIDENCE for example  
+* Display Variables  
+* Use roborealm's network tables function to push the value to network tables.  
 
 Check out the screen - it should make you happy.
-Save the filter
+Save the filter.  
 
-Follow the steps in the programming guide for network tables setup.
+Follow the steps in the programming guide for network tables setup.  There are 2 pieces to this - roborealm writes the value to network tables and the robot reads the value from network tables.  Now the robot code can take action based on the value pushed through network tables.
 
-Figure out how to push the LEFT_TARGET_CONFIDENCE value into network tables.
+According to the docs you should be able to see the value being passed in the default LabView dashboard.  You can also see the value in the Java dashboard.
 
-Read the LEFT_TARGET_CONFIDENCE value in the robot code.
