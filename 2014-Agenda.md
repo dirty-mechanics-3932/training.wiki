@@ -12,7 +12,7 @@ Suggested Reading:
 Software Agenda
 - Future:  Re-establish fully functional autonomous with robo realm and hot goal capability
 - Future:  Look at better event model mechanisms for solving iterative processing.  When we want to take some action we always have to account for the fact that we're going through an iterative loop.  How can we separate out timing from controlling?  
--- Plan:  Look a button event model and use it for a basis for discussions around why some of our controls don't seem to work reliably.  Could bouncing be the cause (how do we check?  maybe a press/hold display on screen that will show released to check for unexpected release events?  Radu?)?  How do we get the buttons to feel more responsive?  What other things can we do in the code to make a better event model and remove the dependencies on timing things in our code?
+-- Plan:  Look a button event model and use it for a basis for discussions around why some of our controls don't seem to work reliably.  Could bouncing be the cause (how do we check?  maybe a press/hold display on screen that will show released to check for unexpected release events?  Radu?)?  How do we get the buttons to feel more responsive?  What other things can we do in the code to make a better event model and remove the dependencies on timing things in our code?  
 - In progress:  Understand how to use the version control system (github) in order to reliably version the code  
 -- Plan:  
 --- Schedule training with github's educational support staff
@@ -25,9 +25,9 @@ Software Agenda
 -- Plan:  
 --- As soon as the new eclipse based platform and new API become available I hope to introduce JUnit to further demonstrate safe refactoring techniques using TDD.  
 --- Get some of the legacy code under test, particularly areas that may be problematic  
---- Review and refactor the button code which was developed using TDD.  Discuss some of the design concepts that were driven by TDD such as passing time values as method parameters to allow for better testing.  This eliminated the coupling with the system time.  
+--- Review and refactor the button code which was developed using TDD.  Discuss some of the design concepts that were driven by TDD such as passing time values as method parameters to allow for better testing.  This eliminated the coupling with the system time.  The architecture of the button listener needs improving - you can't get from the handler to what button activates it easily.    
 - Future:  Demonstrate the capabilities (value and accuracy) of various sensors including acoustic range finders, infrared range finders, break beam sensors, etc.  
 -- Plan:  
 --- Construct a test board with cRIO and various sensors  
 --- Have students code sample programs with reusable classes using good OO design  
---- Interact with the smart dashboard where appropriate  
+--- Interact with the smart dashboard where appropriate, in particular it would be highly desirable to be able to set a value from the dashboard in real time to fine tune settings.  Considerations:  range checking on inputs.  
