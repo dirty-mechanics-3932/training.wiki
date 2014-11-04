@@ -9,6 +9,7 @@ Your arm position is read vertically, with a 70-90 degree angle up corresponding
     rightArm.getY();
 
 Your remaining body parts are used for buttons. Button number...
+
 1. Head to the right
 2. Head to the left
 3. Right leg out to the right
@@ -17,6 +18,7 @@ Your remaining body parts are used for buttons. Button number...
 6. Right Leg Back
 7. Left Leg Forward
 8. Left Leg Back
+
 Buttons may be accessed from either "joystick".
 
     leftArm.getRawButton(5);
