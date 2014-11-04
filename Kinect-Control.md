@@ -26,3 +26,5 @@ Buttons may be accessed from either "joystick".
 Button number 9 indicates whether you are in-range and your arms are in-plane; i.e. readable by the Kinect.
 
 If either of your arms goes out of a vertical plane (forward or backward) or out of range of the Kinect (across your body), **every single button on the Kinect will return false and every axis 0**.  So if the robot goes out of control, **cross your arms across your chest**.
+
+Source: [http://firstforge.wpi.edu/sf/go/doc1300?nav=1](http://firstforge.wpi.edu/sf/go/doc1300?nav=1)
