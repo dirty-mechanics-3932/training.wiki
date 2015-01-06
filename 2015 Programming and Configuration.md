@@ -2,8 +2,8 @@
 
 [WPI: 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485)  
 Notes:  
-The steps say install JDK 8 but show selecting JDK 7.  You need JDK 8.  
-If you need to install JDK 8 you will need to add the JVM to eclipse which involves figuring out where the JDK 8 home directory is.  On a mac run...  
+The steps say install JDK 8 but show selecting JDK 7.  You probably want JDK 8 but I think either will work.  
+If you need to install the JDK you will need to add the JVM to eclipse which involves figuring out where the JDK home directory is.  On a mac run...  
 /usr/libexec/java_home  
 ...sorry, don't have the command for windows users.
 
