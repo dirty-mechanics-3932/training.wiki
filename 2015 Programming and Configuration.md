@@ -1,5 +1,9 @@
 [NI: 2014 FRC Installation Guide: NI FRC Update Suite](https://decibel.ni.com/content/docs/DOC-33343) 
 
-[WPI: 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485) 
+[WPI: 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485)  
+Note that if you need to install JDK 8 you will need to add the JVM to eclipse which involves figuring out where the JDK 8 home directory is.  On a mac run...  
+/usr/libexec/java_home  
+...sorry, don't have the command for windows users.
 
 [Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
+
