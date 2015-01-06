@@ -1,7 +1,9 @@
 [NI: 2014 FRC Installation Guide: NI FRC Update Suite](https://decibel.ni.com/content/docs/DOC-33343) 
 
 [WPI: 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485)  
-Note that if you need to install JDK 8 you will need to add the JVM to eclipse which involves figuring out where the JDK 8 home directory is.  On a mac run...  
+Notes:  
+The steps say install JDK 8 but show selecting JDK 7.  You need JDK 8.  
+If you need to install JDK 8 you will need to add the JVM to eclipse which involves figuring out where the JDK 8 home directory is.  On a mac run...  
 /usr/libexec/java_home  
 ...sorry, don't have the command for windows users.
 
