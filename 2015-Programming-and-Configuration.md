@@ -9,3 +9,7 @@ If you need to install the JDK you will need to add the JVM to eclipse which inv
 
 [Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
 
+RobotBuilder video:
+
+https://www.youtube.com/watch?v=k7PaYcjDEDc
+
