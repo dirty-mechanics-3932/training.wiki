@@ -9,3 +9,5 @@ Training Exercises
 * Pushing Changes - Stores to Repository
 * Forking
 * Merging
+
+[Applied PID Controller Theory (Brian Douglas Video)](https://www.youtube.com/watch?v=XfAt6hNV8XM&src_vid=UR0hOmjaHp0&feature=iv&annotation_id=annotation_891845)  
