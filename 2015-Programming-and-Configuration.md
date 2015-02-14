@@ -13,3 +13,13 @@ RobotBuilder video:
 
 https://www.youtube.com/watch?v=k7PaYcjDEDc
 
+
+Notes on making Commands:
+
+When writing open loop (fire and forget) commands put the command to run in initialize method with a timeout.  Put isTimedOut into the isFinished method so the command will stop when it times out.  Put something in the end method to make sure what ever action was started is stopped.
+
+The command will run until the timeout is reached or it is interrupted.
+
+When writing closed loop (do until some condition is sensed) commands put to run in the execute method.  You can still specify a timeout if that's desirable, e.g. you might want to run "crab left" but give up after 5 seconds if it hasn't succeeded.
+
+
