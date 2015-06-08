@@ -1,6 +1,7 @@
 [NI: 2014 FRC Installation Guide: NI FRC Update Suite](https://decibel.ni.com/content/docs/DOC-33343) 
 
 [WPI: 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485)  
+[Imaging the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)
 Notes:  
 The steps say install JDK 8 but show selecting JDK 7.  You probably want JDK 8 but I think either will work.  
 If you need to install the JDK you will need to add the JVM to eclipse which involves figuring out where the JDK home directory is.  On a mac run...  
