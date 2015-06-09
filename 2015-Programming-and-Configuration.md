@@ -1,4 +1,3 @@
-[NI: 2014 FRC Installation Guide: NI FRC Update Suite](https://decibel.ni.com/content/docs/DOC-33343)   
 [NI: 2015 Update](http://www.ni.com/download/first-robotics-software-2015/5112/en/)  
 [WPI: 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485)  
 [Imaging the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)  
