@@ -9,6 +9,11 @@ If you need to install the JDK you will need to add the JVM to eclipse which inv
 /usr/libexec/java_home  
 ...sorry, don't have the command for windows users.
 
+A common problem with the setup seems to be missing the mapping for the classpath variables for wpilib and network tables.  To fix the problem right mouse the project, pick java build properties, go to the libraries tab and edit the wpilib variable.  Add a new variable (if you don't have it already) and use the "file" button to point it to the wpilib jar in the user's directory...
+<path to user home>/wpilib/java/current/lib/WPILib.jar
+
+Do the same thing for networktables.
+
 [Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
 
 RobotBuilder video:
