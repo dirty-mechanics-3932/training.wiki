@@ -33,6 +33,6 @@ When writing closed loop (do until some condition is sensed) commands put to run
 [RoboRealm](http://www.roborealm.com/d.php?e=adamgresh@gmail.com&k=7054821)  
 [NetworkTables](http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side)  
 [OpenCV on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=106121)  
-
+[2012 Vision White Paper](https://decibel.ni.com/content/docs/DOC-20173)  
 
 
