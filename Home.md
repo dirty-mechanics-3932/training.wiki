@@ -4,7 +4,7 @@ Welcome to the training wiki!
 [Getting Started](https://github.com/dirty-mechanics-3932/training/wiki/Getting-Started)
 
 Training Exercises
-* Cloning a Repository
+* [Cloning a Repository](https://github.com/dirty-mechanics-3932/training/wiki/Cloning-a-Repository)
 * Committing Changes - Stores Locally
 * Pushing Changes - Stores to Repository
 * Forking
