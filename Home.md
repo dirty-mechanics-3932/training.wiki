@@ -16,9 +16,6 @@ When coding always remember:  *DO NO HARM*.  Don't write "temporary code" that i
 
 Always leave the robot imaged with the most recent good build unless a specific requirement for a different build has been called out and communicated to the team.
 
-Wiki:  
-*https://github.com/dirty-mechanics-3932/training/wiki*<br>
-
 FRC Offers a RobotBuilder:<br>
 *http://wpilib.screenstepslive.com/s/3120/m/7882/l/80358-starting-robotbuilder*<br>
 
