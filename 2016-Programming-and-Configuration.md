@@ -5,6 +5,10 @@ Restart eclipse if prompted
 Install the development plugins   
 Install the [C++ Toolchain](http://first.wpi.edu/FRC/roborio/toolchains/)   
 Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) to eclipse    
+- help
+- install new software
+- add the url  http://first.wpi.edu/FRC/roborio/release/eclipse/
+- install the available software    
 Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview)   
 
 HOW TO:
