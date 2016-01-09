@@ -8,7 +8,8 @@ Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/14500
 - help
 - install new software
 - add the url  http://first.wpi.edu/FRC/roborio/release/eclipse/
-- install the available software    
+- install the available software   
+Create a [benchtest robot](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145307-creating-your-benchtop-test-program) to make sure Eclipse is fully configured 
 Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview)   
 Install a [GitHub client](https://desktop.github.com/) for Windows or Mac   
 Checkout the source code for the appropriate project (e.g. [2015 java](https://github.com/dirty-mechanics-3932/2015Robot))   
