@@ -1,6 +1,10 @@
-Install [Java]()    
-Install [Eclipse]() for Java  
-[Add the C++ environment](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) through the "install new software" option in eclipse (under help)   
+Install [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)    
+Install [Eclipse](http://www.eclipse.org/) for Java  
+[Add the C++ environment](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) through the "install new software" option in eclipse (under help)
+Restart eclipse if prompted
+Install the development plugins   
+Install the [C++ Toolchain](http://first.wpi.edu/FRC/roborio/toolchains/)
+Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) to eclipse  
 Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview)   
 
 HOW TO:
