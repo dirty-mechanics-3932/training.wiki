@@ -19,7 +19,11 @@ Once the kit of parts has been received we can enter the 2016 license key (don't
 
 GIT:  
 Install a [GitHub client](https://desktop.github.com/) for Windows or Mac 
-Checkout the source code for the appropriate project (e.g. [2015 java](https://github.com/dirty-mechanics-3932/2015Robot))  
+Checkout the source code for the appropriate project (e.g. [2015 java](https://github.com/dirty-mechanics-3932/2015Robot))   
+Import the project into the workspace (File/Import/Existing...)  
+Check for and fix any errors.  A common problem with the java setup seems to be missing the mapping for the classpath variables for wpilib and network tables.  To fix the problem right mouse the project, pick java build properties, go to the libraries tab and edit the wpilib variable.  Add a new variable (if you don't have it already) and use the "file" button to point it to the wpilib jar in the user's directory...
+<path to user home>/wpilib/java/current/lib/WPILib.jar
+  
 
 
 
@@ -33,8 +37,6 @@ If you need to install the JDK you will need to add the JVM to eclipse which inv
 /usr/libexec/java_home  
 ...sorry, don't have the command for windows users.
 
-A common problem with the java setup seems to be missing the mapping for the classpath variables for wpilib and network tables.  To fix the problem right mouse the project, pick java build properties, go to the libraries tab and edit the wpilib variable.  Add a new variable (if you don't have it already) and use the "file" button to point it to the wpilib jar in the user's directory...
-<path to user home>/wpilib/java/current/lib/WPILib.jar
 
 Do the same thing for networktables.
 
