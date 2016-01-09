@@ -10,6 +10,8 @@ Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/14500
 - add the url  http://first.wpi.edu/FRC/roborio/release/eclipse/
 - install the available software    
 Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview)   
+Install a [GitHub client](https://desktop.github.com/) for Windows or Mac   
+Checkout the source code for the appropriate project (e.g. [2015 java](https://github.com/dirty-mechanics-3932/2015Robot))   
 
 HOW TO:
 [Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)  
