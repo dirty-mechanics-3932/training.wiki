@@ -27,9 +27,12 @@ Check for and fix any errors.  A common problem with the java setup seems to be 
 
 
 
-HOW TO:
+HOW TO:   
 [Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)   
-[Program the CAN bus devices](http://wpilib.screenstepslive.com/s/4485/m/13503/l/216217-updating-and-configuring-pneumatics-control-module-and-power-distribution-panel) 
+[Program the CAN bus devices](http://wpilib.screenstepslive.com/s/4485/m/13503/l/216217-updating-and-configuring-pneumatics-control-module-and-power-distribution-panel)   
+[Use the RobotBuilder](https://www.youtube.com/watch?v=k7PaYcjDEDc)
+
+
 
 Notes:  
 The steps say install JDK 8 but show selecting JDK 7.  You probably want JDK 8 but I think either will work.  
@@ -41,10 +44,6 @@ If you need to install the JDK you will need to add the JVM to eclipse which inv
 Do the same thing for networktables.
 
 [Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
-
-RobotBuilder video:
-
-https://www.youtube.com/watch?v=k7PaYcjDEDc
 
 
 Notes on making Commands:
