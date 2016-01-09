@@ -1,6 +1,6 @@
 Install [Java]()  
 Install [Eclipse]() for Java 
-Add the C++ environment through the eclipse marketplace 
+[Add the C++ environment](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) through the "install new software" option in eclipse (under help) 
 Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview) 
 
 HOW TO:
