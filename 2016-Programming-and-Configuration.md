@@ -1,3 +1,4 @@
+PROGRAMMING ENVIRONMENT:   
 Install [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)    
 Install [Eclipse](http://www.eclipse.org/) for Java  
 [Add the C++ environment](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) through the "install new software" option in eclipse (under help)
@@ -9,10 +10,17 @@ Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/14500
 - install new software
 - add the url  http://first.wpi.edu/FRC/roborio/release/eclipse/
 - install the available software   
-Create a [benchtest robot](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145307-creating-your-benchtop-test-program) to make sure Eclipse is fully configured 
+Create a [benchtest robot](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145307-creating-your-benchtop-test-program) to make sure Eclipse is fully configured    
+
+DRIVER'S STATION:
 Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview)   
-Install a [GitHub client](https://desktop.github.com/) for Windows or Mac   
-Checkout the source code for the appropriate project (e.g. [2015 java](https://github.com/dirty-mechanics-3932/2015Robot))   
+ 
+
+GIT:  
+Install a [GitHub client](https://desktop.github.com/) for Windows or Mac 
+Checkout the source code for the appropriate project (e.g. [2015 java](https://github.com/dirty-mechanics-3932/2015Robot))  
+
+Once the kit of parts has been received we can enter the 2016 license key (don't post license keys on the wiki!) 
 
 HOW TO:
 [Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)  
