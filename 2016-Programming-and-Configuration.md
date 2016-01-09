@@ -28,7 +28,7 @@ Check for and fix any errors.  A common problem with the java setup seems to be 
 
 
 HOW TO:
-[Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)  
+[Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)   
 [Program the CAN bus devices](http://wpilib.screenstepslive.com/s/4485/m/13503/l/216217-updating-and-configuring-pneumatics-control-module-and-power-distribution-panel) 
 
 Notes:  
