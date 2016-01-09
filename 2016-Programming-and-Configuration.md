@@ -1,0 +1,42 @@
+Install [Java]()  
+Install [Eclipse]() for Java 
+Add the C++ environment through the eclipse marketplace 
+Install the [2016 Driver Station (PC Only)](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview) 
+
+HOW TO:
+[Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)  
+[Program the CAN bus devices](http://wpilib.screenstepslive.com/s/4485/m/13503/l/216217-updating-and-configuring-pneumatics-control-module-and-power-distribution-panel) 
+
+Notes:  
+The steps say install JDK 8 but show selecting JDK 7.  You probably want JDK 8 but I think either will work.  
+If you need to install the JDK you will need to add the JVM to eclipse which involves figuring out where the JDK home directory is.  On a mac run...  
+/usr/libexec/java_home  
+...sorry, don't have the command for windows users.
+
+A common problem with the java setup seems to be missing the mapping for the classpath variables for wpilib and network tables.  To fix the problem right mouse the project, pick java build properties, go to the libraries tab and edit the wpilib variable.  Add a new variable (if you don't have it already) and use the "file" button to point it to the wpilib jar in the user's directory...
+<path to user home>/wpilib/java/current/lib/WPILib.jar
+
+Do the same thing for networktables.
+
+[Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
+
+RobotBuilder video:
+
+https://www.youtube.com/watch?v=k7PaYcjDEDc
+
+
+Notes on making Commands:
+
+When writing open loop (fire and forget) commands put the command to run in initialize method with a timeout.  Put isTimedOut into the isFinished method so the command will stop when it times out.  Put something in the end method to make sure what ever action was started is stopped.
+
+The command will run until the timeout is reached or it is interrupted.
+
+When writing closed loop (do until some condition is sensed) commands put to run in the execute method.  You can still specify a timeout if that's desirable, e.g. you might want to run "crab left" but give up after 5 seconds if it hasn't succeeded.
+
+
+[RoboRealm](http://www.roborealm.com/d.php?e=adamgresh@gmail.com&k=7054821)  
+[NetworkTables](http://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side)  
+[OpenCV on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=106121)  
+[2012 Vision White Paper](https://decibel.ni.com/content/docs/DOC-20173)  
+
+
