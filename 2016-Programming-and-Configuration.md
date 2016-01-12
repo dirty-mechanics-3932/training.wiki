@@ -60,4 +60,6 @@ When writing closed loop (do until some condition is sensed) commands put to run
 [OpenCV on Chief Delphi](http://www.chiefdelphi.com/forums/showthread.php?t=106121)  
 [2012 Vision White Paper](https://decibel.ni.com/content/docs/DOC-20173)  
 
+New to Java?  [Tutorials from Oracle](http://docs.oracle.com/javase/tutorial/) are available!
+
 
