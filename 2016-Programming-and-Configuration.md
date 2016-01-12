@@ -35,13 +35,15 @@ HOW TO:
 
 
 Notes:  
-The steps say install JDK 8 but show selecting JDK 7.  You probably want JDK 8 but I think either will work.  
+The steps say install JDK 8 but show selecting JDK 7.  You probably MUST use JDK 8 this year.
+
 If you need to install the JDK you will need to add the JVM to eclipse which involves figuring out where the JDK home directory is.  On a mac run...  
 /usr/libexec/java_home  
 ...sorry, don't have the command for windows users.
 
+You may need to map the 2 WPI libs (WPI and screensteps) in the classpath. (no tutorial yet)   
 
-Do the same thing for networktables.
+This years robot builder might not be including the src folder in the project classpath (or we all made the same mistake going through the tutorial).  If that happens follow the instructions on this [youtube video to add the src folder to the classpath](https://www.youtube.com/edit?o=U&video_id=ixMtCEGoYtM).   
 
 [Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
 
