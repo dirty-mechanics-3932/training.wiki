@@ -5,7 +5,7 @@ Install [Eclipse](http://www.eclipse.org/) for Java
 Restart eclipse if prompted
 Install the development plugins   
 Install the [C++ Toolchain](http://first.wpi.edu/FRC/roborio/toolchains/)   
-Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) to eclipse    
+Add the [WPILib plugin](http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java) (http://first.wpi.edu/FRC/roborio/release/eclipse/) to eclipse    
 - help
 - install new software
 - add the url  http://first.wpi.edu/FRC/roborio/release/eclipse/
