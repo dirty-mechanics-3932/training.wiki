@@ -46,6 +46,7 @@ You may need to map the 2 WPI libs (WPI and screensteps) in the classpath. (no t
 This years robot builder might not be including the src folder in the project classpath (or we all made the same mistake going through the tutorial).  If that happens follow the instructions on this [youtube video to add the src folder to the classpath](https://www.youtube.com/edit?o=U&video_id=ixMtCEGoYtM).   
 
 [Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
+[This year's images for vision processing](https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016;jsessionid=lTDivfO6aMqkbliUAUatkFk8.tf) can be found on the TeamForge website.  Note that there are also many other valuable resources there including source code for the WPI libraries and tools.
 
 
 Notes on making Commands:
