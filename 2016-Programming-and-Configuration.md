@@ -24,30 +24,25 @@ Import the project into the workspace (File/Import/Existing...)
 Check for and fix any errors.  A common problem with the java setup seems to be missing the mapping for the classpath variables for wpilib and network tables.  To fix the problem right mouse the project, pick java build properties, go to the libraries tab and edit the wpilib variable.  Add a new variable (if you don't have it already) and use the "file" button to point it to the wpilib jar in the user's directory...
 <path to user home>/wpilib/java/current/lib/WPILib.jar
   
-
-
-
 HOW TO:   
 [Image the roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)   
 [Program the CAN bus devices](http://wpilib.screenstepslive.com/s/4485/m/13503/l/216217-updating-and-configuring-pneumatics-control-module-and-power-distribution-panel)   
 [Use the RobotBuilder](https://www.youtube.com/watch?v=k7PaYcjDEDc)
 
-
-
 Notes:  
-The steps say install JDK 8 but show selecting JDK 7.  You probably MUST use JDK 8 this year.
+[This year's images for vision processing](https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016;jsessionid=lTDivfO6aMqkbliUAUatkFk8.tf) can be found on the TeamForge website.  Note that there are also many other valuable resources there including source code for the WPI libraries and tools.   
+
+The steps say install JDK 8 but show selecting JDK 7.  You MUST use JDK 8 this year.
 
 If you need to install the JDK you will need to add the JVM to eclipse which involves figuring out where the JDK home directory is.  On a mac run...  
 /usr/libexec/java_home  
 ...sorry, don't have the command for windows users.
 
-You may need to map the 2 WPI libs (WPI and screensteps) in the classpath. (no tutorial yet)   
+You may need to map the 2 WPI libs (WPI and screensteps) in the classpath. (no tutorial yet).   
 
 This years robot builder might not be including the src folder in the project classpath (or we all made the same mistake going through the tutorial).  If that happens follow the instructions on this [youtube video to add the src folder to the classpath](https://www.youtube.com/edit?o=U&video_id=ixMtCEGoYtM).   
 
-[Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)
-[This year's images for vision processing](https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016;jsessionid=lTDivfO6aMqkbliUAUatkFk8.tf) can be found on the TeamForge website.  Note that there are also many other valuable resources there including source code for the WPI libraries and tools.
-
+[Using a configuration file with smart dashboard to set preferences](http://wpilib.screenstepslive.com/s/3120/m/7932/l/81114-setting-robot-preferences-from-smartdashboard)   
 
 Notes on making Commands:
 
