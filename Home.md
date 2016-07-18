@@ -18,6 +18,8 @@ Always leave the robot imaged with the most recent good build unless a specific 
 
 FRC Offers a RobotBuilder:<br>
 *http://wpilib.screenstepslive.com/s/3120/m/7882/l/80358-starting-robotbuilder*<br>
+*https://www.youtube.com/watch?v=k7PaYcjDEDc&index=1&list=PLYA9eZLlgz7t9Oleid2wtlgnvhGObeKzp*<br>  
+
 
 Test Mode:  <br>
 *http://wpilib.screenstepslive.com/s/3120/m/8564/l/87776-using-test-mode*<br>
